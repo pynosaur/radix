@@ -1,0 +1,5 @@
+name: radix
+version: 0.1.0
+author: @spacemany2k38
+description: Convert integers between number bases (2 to 36)
+type: cli-tool
